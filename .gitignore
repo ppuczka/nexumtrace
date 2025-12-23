@@ -1,0 +1,40 @@
+############################
+# Go Build Artifacts
+############################
+bin/
+build/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Dependency directories
+vendor/
+
+############################
+# VS Code
+############################
+.vscode/
+*.code-workspace
+
+############################
+# JetBrains IDEs (GoLand, IntelliJ, etc.)
+############################
+.idea/
+*.iml
+out/
+# JetBrains caches
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/httpRequests
+.idea/**/dataSources

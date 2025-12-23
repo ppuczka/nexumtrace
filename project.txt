@@ -1,0 +1,13 @@
+/cmd
+    reconx/        → main CLI entrypoint
+/internal
+    scanner/       → port scanning, nmap integration
+    services/      → HTTP, SSH, SMB, DNS enumeration modules
+    osint/         → passive recon modules
+    tls/           → TLS/SSL analyzer
+    tunnel/        → socat/ssh tunnel orchestrator
+    utils/         → helpers (exec, parsing, output formatting)
+    report/        → JSON, text, markdown output
+/pkg
+    nmap/          → wrapper for Ullaakut/nmap
+    gopacket/      → packet capture (optional)
